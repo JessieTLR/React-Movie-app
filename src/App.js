@@ -2,7 +2,6 @@ import { BrowserRouter, Routes, Route } from "react-router-dom";
 import React, { useState } from "react";
 import Home from "./Pages/Home";
 import Favorites from "./Pages/Favorites";
-import Header from "./components/Header";
 import "../src/style/style.scss";
 
 function App() {
