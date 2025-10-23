@@ -1,0 +1,25 @@
+
+$background: #0f0a1a;       
+$foreground: #1a1025;      
+$primary: #a855f7;          
+$accent-yellow: #f5c518;    
+$text-light: #f3e8ff;
+$text-muted: #b79df2;
+$shadow: rgba(0, 0, 0, 0.4);
+
+$radius: 10px;
+$transition: all 0.3s ease;
+
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Inter", "Poppins", sans-serif;
+  background-color: $background;
+  color: $text-light;
+  min-height: 100vh;
+}

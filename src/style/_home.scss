@@ -1,0 +1,51 @@
+.home {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin: 2rem 0;
+
+  .input-home {
+    width: 40%;
+    min-width: 250px;
+    padding: 0.6rem 1rem;
+    border: 1px solid $text-muted;
+    border-radius: 25px;
+    background-color: $background;
+    color: $text-light;
+    outline: none;
+
+    &:focus {
+      border-color: $primary;
+    }
+  }
+
+  button {
+    display: flex;
+    align-items: center;
+    gap: 0.3rem;
+    padding: 0.5rem 1rem;
+    border-radius: 25px;
+    border: 1px solid $primary;
+    background-color: transparent;
+    color: $primary;
+    font-weight: 500;
+
+    i {
+      font-size: 0.9rem;
+    }
+
+    &:hover {
+      background-color: $primary;
+      color: $background;
+    }
+  }
+}
+
+.notFilm {
+  text-align: center;
+  color: $text-muted;
+  font-size: 1.1rem;
+  margin-top: 3rem;
+}

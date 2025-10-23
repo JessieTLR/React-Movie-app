@@ -1,0 +1,28 @@
+.favoris {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 1.5rem;
+  padding: 2rem;
+
+  .remove {
+    background-color: transparent;
+    border: 1px solid $primary;
+    color: $primary;
+    padding: 0.4rem 0.8rem;
+    border-radius: 6px;
+    font-size: 0.85rem;
+    margin-top: 0.5rem;
+    transition: $transition;
+
+    &:hover {
+      background-color: $primary;
+      color: $background;
+    }
+  }
+}
+
+p {
+  text-align: center;
+  color: $text-muted;
+  margin-top: 2rem;
+}
