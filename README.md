@@ -1,70 +1,60 @@
-# Getting Started with Create React App
+# 🎬 MovieApp – React & API
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+**Projet** : [MovieApp – React (Jessie Besset)] (https://movieapp-jessieb.netlify.app/)  
+Une application web moderne développée avec **React**, permettant de rechercher et consulter des films grâce à l’intégration d’une API externe.  
+Ce projet met en œuvre les compétences que j’ai acquises en HTML, CSS/SASS, JavaScript, React, SEO, Git/GitHub et déploiement sur Netlify.
 
-## Available Scripts
+---
 
-In the project directory, you can run:
+## 🚀 Fonctionnalités principales
 
-### `npm start`
+- Recherche de films en temps réel via une API publique  
+- Affichage dynamique des affiches, titres, notes et résumés  
+- Design responsive adapté aux mobiles, tablettes et desktops  
+- Déploiement sur Netlify pour un accès public fluide  
+- Optimisation SEO (structure HTML sémantique, balises meta, chargement performant)  
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+---
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+## 🧠 Objectifs pédagogiques
 
-### `npm test`
+- Construire une SPA avec React  
+- Consommer une API REST pour récupérer des données de films  
+- Gérer le state avec les hooks (`useState`, `useEffect`)  
+- Créer des composants réutilisables et une architecture claire  
+- Appliquer un design moderne avec CSS3 / SASS  
+- Mettre en place un workflow de versioning via Git/GitHub  
+- Déployer facilement en production via Netlify  
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+---
 
-### `npm run build`
+## 🛠️ Stack technique
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+| Technologie         | Utilisation                           |
+|---------------------|---------------------------------------|
+| React               | Framework front-end                   |
+| HTML5 / CSS3 / SASS | Structuration & styles responsives    |
+| JavaScript (ES6+)   | Logique applicative                   |
+| Git / GitHub        | Gestion de version                    |
+| Netlify             | Hébergement et déploiement            |
+| API publique        | Récupération de données de films      |
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+---
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+💡 Améliorations futures
 
-### `npm run eject`
+Pagination ou chargement infini des résultats
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+Filtrage par genre, année ou popularité
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+Intégration d’un système d’authentification utilisateur
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+Ajout de tests unitaires avec Jest / React Testing Library
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+Passage à React Router pour navigation complète
 
-## Learn More
+Utilisation de contexts ou Redux pour gestion d’état globale
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+Jessie BESSET – Développeuse Web Front-End Junior
+📧 jessiebesset@hotmail.fr
+portfolio-jessiebesset.netlify.app
